@@ -1,5 +1,310 @@
-/* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
-
 .page {
-  /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
+  font-family: var(--font-family);
+  font-size: 18px;
+  line-height: 23.4px;
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  background-image: var(--bg-image);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  min-inline-size: 375px;
+  overflow-x: clip;
+}
+
+.decorated-zone {
+  position: relative;
+}
+
+.decorated-zone::before,
+.decorated-zone::after {
+  content: '';
+  position: absolute;
+  inline-size: 25px;
+  block-size: 25px;
+  pointer-events: none;
+}
+
+.decorated-zone::before {
+  inset-block-start: var(--page-padding);
+  inset-inline-end: var(--page-padding);
+  border-block-start: 1px solid var(--decor-color);
+  border-inline-end: 1px solid var(--decor-color);
+}
+
+.decorated-zone::after {
+  inset-block-end: var(--page-padding);
+  inset-inline-start: var(--page-padding);
+  border-block-end: 1px solid var(--decor-color);
+  border-inline-start: 1px solid var(--decor-color);
+}
+
+.rec-badge {
+  position: absolute;
+  inset-block-start: var(--page-padding);
+  inset-inline-end: calc(var(--page-padding) + 28px);
+  display: var(--rec-visibility);
+  font-size: 18px;
+  line-height: 25px;
+  text-transform: uppercase;
+  color: var(--accent-color);
+}
+
+.rec-badge::after {
+  content: '';
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-end: -19px;
+  transform: translateY(-50%);
+  inline-size: 9px;
+  block-size: 9px;
+  border-radius: 50%;
+  background-color: var(--accent-color);
+  box-shadow: 0 0 4px 2px var(--accent-color);
+}
+
+.header {
+  display: grid;
+  grid-template-rows: 1fr min-content 1fr;
+  align-items: center;
+  min-block-size: 100vh;
+  block-size: 100vh;
+  min-height: 668px;
+  padding: var(--page-padding);
+}
+
+.header__theme-menu {
+  justify-self: end;
+  align-self: center;
+}
+
+.header__theme-menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.header__theme-menu-button {
+  background: transparent;
+  border: 1px solid transparent;
+  padding: 0 13px;
+  line-height: 24px;
+  text-transform: lowercase;
+  color: var(--decor-color);
+  cursor: pointer;
+}
+
+.header__theme-menu-button:hover {
+  border-color: var(--button-hover-color);
+}
+
+.header__theme-menu-button:focus {
+  outline: none;
+}
+
+.header__theme-menu-button:focus-visible {
+  border-block-end-color: var(--decor-color);
+}
+
+.header__theme-menu-button_active {
+  border-color: var(--decor-color);
+  pointer-events: none;
+}
+
+.header__title {
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  line-height: 0.825;
+  color: var(--heading-color);
+  text-shadow: 4px 4px 0 var(--accent-color);
+}
+
+.header__subtitle {
+  justify-self: end;
+  font-weight: 700;
+}
+
+.title-decor {
+  background-color: var(--accent-color);
+  color: var(--title-decor-color);
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--section-gap);
+  padding: 40px var(--page-padding);
+}
+
+.section {
+  display: grid;
+  gap: var(--card-gap);
+}
+
+.section__title {
+  font-size: 18px;
+  line-height: 23.4px;
+  color: var(--decor-color);
+}
+
+.section__subtitle {
+  font-size: 18px;
+  line-height: 23.4px;
+  font-weight: 700;
+}
+
+.section__cards {
+  display: grid;
+  gap: var(--card-gap);
+}
+
+.card {
+  display: grid;
+  gap: 10px;
+}
+
+.card__title {
+  font-size: 18px;
+  line-height: 23.4px;
+  font-weight: 700;
+}
+
+.card__title_regular {
+  font-weight: 400;
+}
+
+.card__text a {
+  text-decoration: none;
+  text-shadow: 2px 2px 0 var(--accent-color);
+}
+
+.card__text a:hover {
+  border-block-end: 1px solid currentColor;
+}
+
+.card__text a:focus {
+  outline: none;
+}
+
+.card__text a:focus-visible {
+  outline: 1px solid currentColor;
+}
+
+.gallery {
+  display: grid;
+  gap: var(--page-padding);
+}
+
+.gallery__image {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.footer {
+  display: grid;
+  place-items: center;
+  min-block-size: 100vh;
+  block-size: 100vh;
+  min-height: 668px;
+  padding: var(--page-padding);
+}
+
+.footer__title {
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  line-height: 0.825;
+  color: var(--heading-color);
+  text-shadow: 2px 2px 0 var(--accent-color);
+}
+
+@media (width >= 768px) {
+  .page {
+    --page-padding: 20px;
+    --section-gap: 80px;
+  }
+
+  .header {
+    min-height: 1024px;
+  }
+
+  .header__title,
+  .footer__title {
+    font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+  }
+
+  .header__title {
+    margin-inline-start: calc(var(--page-padding) * -1);
+  }
+
+  .header__subtitle {
+    inline-size: 364px;
+  }
+
+  .main {
+    padding-block: 60px;
+  }
+
+  .reasons-section,
+  .advice-section {
+    grid-template-columns: 1fr 2fr;
+  }
+
+  .causes-section .section__title {
+    max-inline-size: 236px;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--page-padding);
+  }
+
+  .gallery__image:nth-child(1),
+  .gallery__image:nth-child(5) {
+    grid-column: span 2;
+  }
+
+  .gallery__image:nth-child(2),
+  .gallery__image:nth-child(3) {
+    grid-row: span 2;
+  }
+
+  .footer {
+    min-height: 1024px;
+  }
+}
+
+@media (width >= 1024px) {
+  .header {
+    min-height: 768px;
+  }
+
+  .header__theme-menu {
+    justify-self: center;
+    align-self: start;
+  }
+
+  .header__theme-menu-list {
+    flex-direction: row;
+  }
+
+  .header__subtitle {
+    inline-size: 491px;
+  }
+
+  .reasons-section,
+  .advice-section {
+    grid-template-columns: 315px 1fr;
+  }
+
+  .causes-section .section__title {
+    max-inline-size: 315px;
+  }
+
+  .causes-section__cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footer {
+    min-height: 768px;
+  }
 }
