@@ -4,11 +4,22 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
     <title>Сложно сосредоточиться</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="icon" href="./images/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
     <script src="./scripts/script.js"></script>
   </head>
   <body class="page">
     <header class="header decorated-zone">
+      <span class="rec-indicator" aria-hidden="true">REC</span>
       <nav class="header__theme-menu">
         <ul class="header__theme-menu-list">
           <li class="header__theme-menu-item">
@@ -35,6 +46,175 @@
           </li>
         </ul>
       </nav>
+      <h1 class="header__title">no focus</h1>
+      <p class="header__subtitle title-decor">
+        Что делать, когда не можешь делать ничего<br />
+        Или почему нам так сложно сконцентрироваться, особенно когда очень надо
+      </p>
     </header>
+
+    <main class="main">
+      <section class="section reasons">
+        <h2 class="section__title">Почему сосредоточиться так сложно</h2>
+        <div class="section__cards">
+          <article class="card">
+            <h3 class="card__title title-decor">Многозадачность</h3>
+            <p class="card__text">
+              Особенно сложно сосредоточиться, когда задач много и все они —
+              важные. Где же легендарная многозадачность, когда она так нужна
+              вам (и всем нанимающим менеджерам этого мира)? Дело в том, что её
+              просто не существует. Исследования
+              <a
+                class="text-link"
+                href="#0"
+                target="_blank"
+                rel="noopener noreferrer"
+                >показывают</a
+              >, что мозг человека сосредоточивается только на одной вещи в
+              момент времени.
+            </p>
+            <p class="card__text">
+              Как концентрация может снижаться из-за… концентрации? То есть
+              когда мы стрессуем и пытаемся всё успеть сразу.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card__title title-decor">Дофамин</h3>
+            <p class="card__text">
+              С дофамином всё понятно, но есть нюанс, о котором редко говорят.
+              Стресс, тревога, недосып и бесконечные уведомления вызывают скачки
+              дофамина, из-за которых сложнее удерживать внимание на спокойной
+              работе.
+            </p>
+            <p class="card__text">
+              Постоянный поиск быстрых стимулов истощает ресурс внимания и делает
+              рутину заметно сложнее.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section distractions">
+        <h2 class="section__title">Что снижает концентрацию внимания?</h2>
+        <div class="section__cards distractions__cards">
+          <article class="card">
+            <h3 class="card__title title-decor">Многозадачность</h3>
+            <p class="card__text">
+              Как концентрация может снижаться из-за… концентрации? То есть
+              когда мы стрессуем и пытаемся всё успеть сразу.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card__title title-decor">Еда</h3>
+            <p class="card__text">
+              «Быстрые» углеводы — сахар, белый хлеб, сладости — молниеносно
+              дают энергию, но так же быстро её забирают.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card__title title-decor">Гаджеты</h3>
+            <p class="card__text">
+              Да-да, это та самая ситуация, когда на экране ноутбука — код, в
+              наушниках — подкаст, а на фоне играет видео.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section tips">
+        <h2 class="section__title">
+          Как концентрироваться лучше, чем золотая рыбка (то есть дольше трёх
+          секунд)
+        </h2>
+        <div class="section__cards">
+          <h3 class="section__subtitle title-decor">
+            5 простых (на самом деле не очень) советов
+          </h3>
+          <article class="card">
+            <h4 class="card__title card__title_thin title-decor">
+              Представьте небо и облака
+            </h4>
+            <p class="card__text">
+              Или листья в ручье. Если мысли путаются и тревожат, помогает
+              переключиться на спокойный образ и сделать пару глубоких вдохов.
+            </p>
+          </article>
+          <article class="card">
+            <h4 class="card__title card__title_thin title-decor">
+              Включите музыку
+            </h4>
+            <p class="card__text">
+              Но не любую, и желательно не любимую. Подойдёт спокойная фоновая
+              музыка без резких перепадов громкости.
+            </p>
+          </article>
+          <article class="card">
+            <h4 class="card__title card__title_thin title-decor">
+              Прогуляйтесь
+            </h4>
+            <p class="card__text">
+              Или даже пробегитесь. Лучше — на природе и без телефона в руке,
+              чтобы дать глазам и мозгу сменить фокус.
+            </p>
+          </article>
+          <article class="card">
+            <h4 class="card__title card__title_thin title-decor">
+              Хорошо ешьте
+            </h4>
+            <p class="card__text">
+              Мы — не суперкомпьютер, но качество топлива напрямую влияет на
+              устойчивость внимания в течение дня.
+            </p>
+          </article>
+          <article class="card">
+            <h4 class="card__title card__title_thin title-decor">Читайте</h4>
+            <p class="card__text">
+              Настоящие книги — это не только полезно, но и увлекательно:
+              помогают погрузиться в сюжет без лишних уведомлений.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section gallery">
+        <h2 class="card__title title-decor">А можно в картинках?</h2>
+        <div class="gallery__grid">
+          <img
+            class="gallery__item"
+            src="./images/sunset.png"
+            alt="Закат над горами и спокойной водой в сиренево-розовых тонах"
+            loading="lazy"
+          />
+          <img
+            class="gallery__item"
+            src="./images/ice-cream.png"
+            alt="Миска с шариками мороженого с улыбающимися мордочками и фруктами"
+            loading="lazy"
+          />
+          <img
+            class="gallery__item"
+            src="./images/tape.png"
+            alt="Аудиокассета в окружении курсора мыши и элементов интерфейса"
+            loading="lazy"
+          />
+          <img
+            class="gallery__item"
+            src="./images/books.png"
+            alt="Стопка книг с чашкой в центре на светлом фоне"
+            loading="lazy"
+          />
+          <img
+            class="gallery__item"
+            src="./images/street.png"
+            alt="Тихая улица с деревьями и малоэтажными домами в перспективе"
+            loading="lazy"
+          />
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer decorated-zone">
+      <h2 class="footer__title">focus</h2>
+    </footer>
   </body>
 </html>

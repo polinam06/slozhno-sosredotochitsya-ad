@@ -4,12 +4,12 @@
   --heading-color: #db00ff;
   --accent-color: #ff0070;
   --decor-color: #ff0070;
-  --title-decor-color: #000028;
-  --button-hover-color: rgba(255, 0, 112, 0.4);
-  --rec-visibility: block;
+  --decor-text-color: #000028;
+  --hover-border-color: rgba(255, 0, 112, 0.4);
   --bg-image: url('../images/cover-image-dark.png');
+  --rec-display: block;
 }
 
-.theme-dark .rec-badge {
+.theme-dark .rec-indicator {
   display: block;
 }
