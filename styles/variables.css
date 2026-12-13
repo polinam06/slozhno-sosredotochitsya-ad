@@ -1,17 +1,22 @@
-:root {
-  --font-main: 'IBM Plex mono', monospace;
-  --font-size-base: 18px;
-  --line-height-base: 23.4px;
-  --bg-color: #000028;
+/*
+  Специально для тёмной темы при наличии класса,
+  здесь окажутся стили, которые нужно переопределить принудительно,
+  переключая тему
+*/
+
+:root.theme-dark {
+  /* сохраните этот селектор в приведённом виде.
+    Так стили написанные ниже будут иметь больший вес,
+    чем стили в медиазапросе предпочтений пользователя
+  */
+  --page-bg-color: #000028;
+  --page-bg-image: url('../images/cover-image-dark.png');
   --text-color: #f1b2ce;
-  --heading-color: #db00ff;
   --accent-color: #ff0070;
-  --decor-color: #ff0070;
+  --ui-color: #ff0070;
+  --display-color: #db00ff;
   --decor-text-color: #000028;
-  --hover-border-color: rgba(255, 0, 112, 0.4);
-  --bg-image: url('../images/cover-image-dark.png');
-  --rec-display: block;
-  --page-padding: 10px;
-  --section-gap: 50px;
-  --block-gap: 20px;
+  --rec-display: flex;
+
+  color-scheme: dark;
 }
